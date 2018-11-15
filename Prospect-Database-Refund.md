@@ -1,18 +1,21 @@
 ## Summary
 
-Prospect Database refund section is used to refund the payment of ‘Prospect Database’ subscription using the Authorize.Net refund API. 
+Prospect Database refund section is used to refund the payment of **Prospect Database** subscription using the Authorize.Net refund API. 
 
 ## Architecture
 
 ### Introduction
 We have used [Decorator Design Pattern](https://phpenthusiast.com/blog/the-decorator-design-pattern-in-php-explained) and divided the functionality in features.
 
+### UML Diagram 
+[![uml](Images/Payment/Refund/ProspectDatabaseRefund-UML.JPG)  ](Images/Payment/Refund/ProspectDatabaseRefund-UML.JPG)
+![uml](Images/Payment/Refund/ProspectDatabaseRefund-UML.JPG)  
 
 
 
 We have used symfony decorator service to use the decorator classes.
 
-![uml](Images/Payment/Refund/ProspectDatabaseRefund-UML.JPG)
+
 
 The configuration file for the decorator service is [prospect_refund.yml](https://github.com/ssuhane/VCS/blob/VC-6337_renewal_refund/sf/src/Vcs/VcBundle/Resources/config/prospect_refund.yml)
 
