@@ -1,12 +1,16 @@
 Prospect Database refund section is used to refund the payment of ‘Prospect Database’ subscription using the Authorize.Net refund API. Process is implemented using the ‘Decorator Class Design’ pattern.
+
 We have used symfony decorator service to use the decorator classes.
-The configuration file for the decorator service is [prospect_refund.yml] (https://github.com/ssuhane/VCS/blob/VC-6337_renewal_refund/sf/src/Vcs/VcBundle/Resources/config/prospect_refund.yml)
+
+The configuration file for the decorator service is [prospect_refund.yml](https://github.com/ssuhane/VCS/blob/VC-6337_renewal_refund/sf/src/Vcs/VcBundle/Resources/config/prospect_refund.yml)
+
 Following decorators (features) are used in the Prospect Database refund process. 
 
-1.[ProspectDatabaseTransaction.php] (https://github.com/ssuhane/VCS/blob/VC-6337_renewal_refund/sf/src/Symplr/Payment/Refund/Features/Vendor/ProspectDatabaseTransaction.php)
-      -a.This decorator sets the prospect database transaction and payment to be refunded.
-2.[CalculateRefundAmount.php] (https://github.com/ssuhane/VCS/blob/VC-6337_renewal_refund/sf/src/Symplr/Payment/Refund/Features/Vendor/CalculateRefundAmount.php)
-      -a.This decorator uses the sf/src/Symplr/Payment/Refund/Services/ProspectDatabaseRefundAmount.php service class to calculate the refundable amount.
+1. [ProspectDatabaseTransaction.php](https://github.com/ssuhane/VCS/blob/VC-6337_renewal_refund/sf/src/Symplr/Payment/Refund/Features/Vendor/ProspectDatabaseTransaction.php)
+      *This decorator sets the prospect database transaction and payment to be refunded.
+
+2. [CalculateRefundAmount.php](https://github.com/ssuhane/VCS/blob/VC-6337_renewal_refund/sf/src/Symplr/Payment/Refund/Features/Vendor/CalculateRefundAmount.php)
+      *This decorator uses the sf/src/Symplr/Payment/Refund/Services/ProspectDatabaseRefundAmount.php service class to calculate the refundable amount.
 3.[AuthorizeNetTransaction.php] (https://github.com/ssuhane/VCS/blob/VC-6337_renewal_refund/sf/src/Symplr/Payment/Refund/Features/Vendor/AuthorizeNetTransaction.php)
       -a.This decorator is used to get the transaction details from the Authorize.net using the transaction id which is being refunded.
 4.[AuthorizeNetRefund.php] (https://github.com/ssuhane/VCS/blob/VC-6337_renewal_refund/sf/src/Symplr/Payment/Refund/Features/Vendor/AuthorizeNetRefund.php)
