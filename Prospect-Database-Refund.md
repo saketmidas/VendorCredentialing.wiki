@@ -7,9 +7,6 @@ Prospect Database refund section is used to refund the payment of **Prospect Dat
 ### Introduction
 We have used [Decorator Design Pattern](https://phpenthusiast.com/blog/the-decorator-design-pattern-in-php-explained) and divided the functionality in features.
 
-### UML Diagram 
-[![uml](Images/Payment/Refund/ProspectDatabaseRefund-UML.JPG)  ](Images/Payment/Refund/ProspectDatabaseRefund-UML.JPG)
-
 ### Implementation of decorator container
 The configuration file is [prospect_refund.yml](https://github.com/ssuhane/VCS/blob/VC-6337_renewal_refund/sf/src/Vcs/VcBundle/Resources/config/prospect_refund.yml). Here we add all the feature services and their priority. 
 Example to implement a new feature we just add this:
@@ -42,4 +39,6 @@ decoration_priority will decide the priority of the feature.
 
 6. [ProspectDatabaseRemoval.php](https://github.com/ssuhane/VCS/blob/VC-6337_renewal_refund/sf/src/Symplr/Payment/Refund/Features/Vendor/ProspectDatabaseRemoval.php)
 
+### UML Diagram 
+[![uml](Images/Payment/Refund/ProspectDatabaseRefund-UML.JPG)  ](Images/Payment/Refund/ProspectDatabaseRefund-UML.JPG)
 
