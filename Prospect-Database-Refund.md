@@ -21,6 +21,7 @@ Example to implement a new feature we just add this:
             decorates: vendor.prospect.refund
             decoration_priority: -1
 ```
+decoration_priority will decide the priority of the feature.
 
 ### Features
 
