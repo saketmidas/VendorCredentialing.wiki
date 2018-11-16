@@ -24,12 +24,15 @@ decoration_priority will decide the priority of the feature.
 
 1. [ProspectDatabaseTransaction](https://github.com/ssuhane/VCS/blob/VC-6337_renewal_refund/sf/src/Symplr/Payment/Refund/Features/Vendor/ProspectDatabaseTransaction.php)
 
+This feature set up the prospect database transaction to be refunded in the refund data object. The function **_getTransaction( )_** is used to set the transaction which internally uses **_fetchTransactionDetail( )_** to get the transaction from the repository
 
 2. [CalculateRefundAmount](https://github.com/ssuhane/VCS/blob/VC-6337_renewal_refund/sf/src/Symplr/Payment/Refund/Features/Vendor/CalculateRefundAmount.php)
 
+This feature sets the payment amount to be refunded in the data object. **_setRefundAmount()_** function is used to set the amount which uses _[ProspectDatabaseRefundAmount]()_ service to get the refundable amount.
 
 3. [AuthorizeNetTransaction](https://github.com/ssuhane/VCS/blob/VC-6337_renewal_refund/sf/src/Symplr/Payment/Refund/Features/Vendor/AuthorizeNetTransaction.php)
 
+This feature sets the transaction details from the Authorize.Net for the transaction id to be refunded. **_prepareAuthNetRequestData()_** function is used to prepare the request data array to get the transaction details from the Authorize.Net. **_getTransactionDetails()_** function is used to get the transaction details which uses the **_[AuthnetAim]()_** service class.
 
 4. [AuthorizeNetRefund](https://github.com/ssuhane/VCS/blob/VC-6337_renewal_refund/sf/src/Symplr/Payment/Refund/Features/Vendor/AuthorizeNetRefund.php)
 
