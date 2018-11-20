@@ -64,12 +64,16 @@ This feature is used to refund the payment using Authorize.Net refund API.
 This feature adds the payment success and failure logs in the corresponding database entities **_[PaymentSuccessLog]()_** and **_[PaymentFailureLog]()_** 
 
 **_paySuccessLog()_** function logs the success log and **_payFailureLog()_** function logs the payment failure log
-Also logs payment refund log in the entity **_[VendorPaymentRefundLog]()_** in case of successful refund.
-**_paymentRefundLog()_** function logs the payment refund log.
+
+**_paymentRefundLog()_** function logs the payment refund log in the entity **_[VendorPaymentRefundLog]()_** in case of successful refund.
 
 6. [ProspectDatabaseRemoval](https://github.com/ssuhane/VCS/blob/VC-6337_renewal_refund/sf/src/Symplr/Payment/Refund/Features/Vendor/ProspectDatabaseRemoval.php)
 
 This feature removes the Prospect Database subscription from the vendor account and adds the history for the same in the database.
+
+**_remove()_** function is used to delete the Prospect Database subscription and **_addHistory()_** function is used to insert the history in [PaymentHistory]() table.
+
+Both the function depends on the [ProspectDatabase]() service class.
 
 ### UML Diagram 
 [![uml](Images/Payment/Refund/ProspectDatabaseRefund-UML.JPG)  ](Images/Payment/Refund/ProspectDatabaseRefund-UML.JPG)
