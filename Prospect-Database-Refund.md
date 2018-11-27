@@ -23,9 +23,6 @@ _decoration_priority_ will decide the priority of the feature.
 ### Features
 
 1. [ProspectDatabaseTransaction](Symplr-Payment-Refund-Features-Vendor-ProspectDatabaseTransaction)
-
-This feature is used to fetch the prospect database transaction from the database and set the data in the refund data object. 
-
 2. [CalculateRefundAmount](https://github.com/ssuhane/VCS/blob/VC-6337_renewal_refund/sf/src/Symplr/Payment/Refund/Features/Vendor/CalculateRefundAmount.php)
 
 This feature sets the amount to be refunded in the data object. 
