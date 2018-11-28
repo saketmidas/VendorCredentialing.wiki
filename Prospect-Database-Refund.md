@@ -22,7 +22,7 @@ _decoration_priority_ will decide the priority of the feature.
 
 ### Features
 
-1. [ProspectDatabaseTransaction](Feature - ProspectDatabaseTransaction)
+1. [ProspectDatabaseTransaction](Feature:-Prospect-Database-Transaction)
 2. [CalculateRefundAmount](https://github.com/ssuhane/VCS/blob/VC-6337_renewal_refund/sf/src/Symplr/Payment/Refund/Features/Vendor/CalculateRefundAmount.php)
 
 This feature sets the amount to be refunded in the data object. 
